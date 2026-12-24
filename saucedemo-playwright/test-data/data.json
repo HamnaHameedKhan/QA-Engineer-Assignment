@@ -1,0 +1,10 @@
+{
+  "products": ["Sauce Labs Backpack", "Sauce Labs Bike Light"],
+  "customer": { "firstName": "Test", "lastName": "User", "postalCode": "75500" },
+  "errors": {
+    "usernameRequired": "Epic sadface: Username is required",
+    "invalidLogin": "Epic sadface: Username and password do not match any user in this service",
+    "lockedOut": "Epic sadface: Sorry, this user has been locked out.",
+    "firstNameRequired": "Error: First Name is required"
+  }
+}
